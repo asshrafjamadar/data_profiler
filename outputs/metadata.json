@@ -1,0 +1,229 @@
+{
+  "table": {
+    "name": "order_data.csv",
+    "row_count": 500000,
+    "column_count": 8,
+    "table_score": 78.61,
+    "grade": "B",
+    "primary_key": {
+      "user_composite": {
+        "columns": [
+          "InvoiceNo",
+          "CustomerID"
+        ],
+        "valid": false,
+        "verdict": "\u274c 124640 NULLs and 494405 duplicate rows found"
+      },
+      "top_candidates": [
+        {
+          "column": "Quantity",
+          "score": 30.06,
+          "category": "WEAK"
+        },
+        {
+          "column": "InvoiceNo",
+          "score": 22.03,
+          "category": "WEAK"
+        },
+        {
+          "column": "InvoiceDate",
+          "score": 21.83,
+          "category": "WEAK"
+        },
+        {
+          "column": "UnitPrice",
+          "score": 20.12,
+          "category": "WEAK"
+        },
+        {
+          "column": "Country",
+          "score": 20.0,
+          "category": "WEAK"
+        }
+      ]
+    },
+    "pii_columns": [
+      "InvoiceDate",
+      "CustomerID"
+    ],
+    "generated_at": "2026-11-12T07:15:18"
+  },
+  "columns": [
+    {
+      "name": "InvoiceNo",
+      "logical_type": "text",
+      "physical_type": "string",
+      "nullable": false,
+      "distinct_count": 25397,
+      "uniqueness_ratio": 0.0508,
+      "semantic_tags": [
+        "postal"
+      ],
+      "is_pii": false,
+      "quality_scores": {
+        "completeness": 100.0,
+        "uniqueness": 5.08,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 100.0,
+        "timeliness": 100.0
+      },
+      "quality_composite": 81.02,
+      "issues_count": 0,
+      "lineage_ready": true
+    },
+    {
+      "name": "StockCode",
+      "logical_type": "text",
+      "physical_type": "string",
+      "nullable": true,
+      "distinct_count": 4052,
+      "uniqueness_ratio": 0.0081,
+      "semantic_tags": [
+        "postal"
+      ],
+      "is_pii": false,
+      "quality_scores": {
+        "completeness": 100.0,
+        "uniqueness": 0.81,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 100.0,
+        "timeliness": 100.0
+      },
+      "quality_composite": 80.16,
+      "issues_count": 0,
+      "lineage_ready": true
+    },
+    {
+      "name": "Description",
+      "logical_type": "text",
+      "physical_type": "string",
+      "nullable": true,
+      "distinct_count": 4189,
+      "uniqueness_ratio": 0.0084,
+      "semantic_tags": [],
+      "is_pii": false,
+      "quality_scores": {
+        "completeness": 99.73,
+        "uniqueness": 0.84,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 100.0,
+        "timeliness": 100.0
+      },
+      "quality_composite": 80.1,
+      "issues_count": 0,
+      "lineage_ready": true
+    },
+    {
+      "name": "Quantity",
+      "logical_type": "numeric",
+      "physical_type": "int64",
+      "nullable": false,
+      "distinct_count": 697,
+      "uniqueness_ratio": 0.0014,
+      "semantic_tags": [],
+      "is_pii": false,
+      "quality_scores": {
+        "completeness": 100.0,
+        "uniqueness": 0.14,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 89.2,
+        "timeliness": 100.0
+      },
+      "quality_composite": 78.95,
+      "issues_count": 1,
+      "lineage_ready": true
+    },
+    {
+      "name": "InvoiceDate",
+      "logical_type": "text",
+      "physical_type": "string",
+      "nullable": false,
+      "distinct_count": 22892,
+      "uniqueness_ratio": 0.0458,
+      "semantic_tags": [
+        "phone"
+      ],
+      "is_pii": true,
+      "quality_scores": {
+        "completeness": 100.0,
+        "uniqueness": 4.58,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 100.0,
+        "timeliness": 100.0
+      },
+      "quality_composite": 80.92,
+      "issues_count": 0,
+      "lineage_ready": true
+    },
+    {
+      "name": "UnitPrice",
+      "logical_type": "numeric",
+      "physical_type": "float64",
+      "nullable": false,
+      "distinct_count": 1544,
+      "uniqueness_ratio": 0.0031,
+      "semantic_tags": [],
+      "is_pii": false,
+      "quality_scores": {
+        "completeness": 100.0,
+        "uniqueness": 0.31,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 92.68,
+        "timeliness": 100.0
+      },
+      "quality_composite": 79.33,
+      "issues_count": 1,
+      "lineage_ready": true
+    },
+    {
+      "name": "CustomerID",
+      "logical_type": "numeric",
+      "physical_type": "float64",
+      "nullable": true,
+      "distinct_count": 4367,
+      "uniqueness_ratio": 0.0116,
+      "semantic_tags": [
+        "phone"
+      ],
+      "is_pii": true,
+      "quality_scores": {
+        "completeness": 75.07,
+        "uniqueness": 1.16,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 100.0,
+        "timeliness": 100.0
+      },
+      "quality_composite": 74.0,
+      "issues_count": 1,
+      "lineage_ready": true
+    },
+    {
+      "name": "Country",
+      "logical_type": "text",
+      "physical_type": "string",
+      "nullable": false,
+      "distinct_count": 38,
+      "uniqueness_ratio": 0.0001,
+      "semantic_tags": [],
+      "is_pii": false,
+      "quality_scores": {
+        "completeness": 100.0,
+        "uniqueness": 0.01,
+        "validity": 100.0,
+        "consistency": 100.0,
+        "accuracy": 100.0,
+        "timeliness": 100.0
+      },
+      "quality_composite": 80.0,
+      "issues_count": 0,
+      "lineage_ready": true
+    }
+  ]
+}

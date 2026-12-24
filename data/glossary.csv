@@ -1,0 +1,7 @@
+term,definition,owner,column
+Customer ID,Unique customer identifier assigned at signup,Data Ops,customer_id
+Order ID,Unique order identifier from the order system,Sales Ops,order_id
+Email,Primary contact email (used for receipts + marketing),Marketing,email
+Order Amount,Gross order value in USD before tax,Finance,order_amount
+Signup Date,UTC timestamp of account creation,Product,signup_date
+Status,Current customer lifecycle state,Customer Success,status

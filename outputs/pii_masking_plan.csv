@@ -1,0 +1,3 @@
+column,semantic_tags,masking_strategy,masking_example,reversible,priority,rationale
+InvoiceDate,phone,phone_mask,***,False,HIGH,Keeps last 4 digits for support lookup
+CustomerID,phone,phone_mask,***,False,HIGH,Keeps last 4 digits for support lookup
